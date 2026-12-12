@@ -1,0 +1,8 @@
+{
+  "name": "cv-strategic-solutions",
+  "compatibility_date": "2026-12-12",
+  "assets": {
+    "directory": "."
+  },
+  "workers_dev": true
+}
